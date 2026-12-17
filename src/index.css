@@ -1,438 +1,238 @@
- /*Project: Social Discovery */
- /*File: src/index.css  */
-
- /* This file is just for settings, variables and animations*/
-
- /*========================================- SETTINGS & VARIABLES -===================================*/
- :root {
-   /* All variables */
-   --primary: #00e5ff;
-   --primary-secondary: #74B0E2;
-   --primary-tertiary: #AEDBE1;
-   --primary-quaternary: #0095FF;
-   --primary-quinary: #03498B;
-   --primary-glow: rgba(0, 229, 255, 0.4);
-   --primary-glow-hover: rgba(0, 229, 255, 0.7);
-   /* Backgrounds */
-   --bg-dark: #030712;
-   --bg-card: #0a0c12;
-   /* Typography */
-   --text-main: #ffffff;
-   --text-muted: #8a90a3;
-   --text-dim: #bababa;
-   --text-subtle: #94a3b8;
-   --text-main-oposite: #101010;
-
-   /* Transitions */
-   --transition-fast: all 0.15s ease;
-   --transition-base: all 0.2s ease;
-   --transition-slow: all 0.3s ease;
-   --transition-very-slow: all 1s ease;
-   --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-   --transition-bounce: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-
-
-   /* Fonts */
-   --sans: system-ui, 'Inter', Roboto, sans-serif;
-   --heading: system-ui, 'Inter', Roboto, sans-serif;
-   --mono: ui-monospace, Consolas, monospace;
-   --Comfortaa: 'Comfortaa', Roboto, sans-serif;
-   --Montserrat: 'Montserrat', Roboto, sans-serif;
-   --Press-Start-2P: 'Press Start 2P', Roboto, sans-serif;
-   --Doto: 'doto', Roboto, sans-serif;
-   --tech: 'orbitron', inter, sans-serif;
-   /* For text-readablity etc. */
-   font: 18px/145% var(--sans);
-   letter-spacing: 0.18px;
-   color: var(--text);
-   font-synthesis: none;
-   text-rendering: optimizeLegibility;
-   -webkit-font-smoothing: antialiased;
-   -moz-osx-font-smoothing: grayscale;
-   font-optical-sizing: auto;
-   font-style: normal;
-
-
-   @media (max-width: 1024px) {
-     font-size: 16px;
-   }
-
-   /* h1,h2,p,a {
-    filter: invert(2) brightness(2);
-  } */
- }
-
- /* This #root is a id of a div that is inside of body tag everything lives inside this */
- #root {
-   width: 100%;
-   margin: 0 auto;
-   text-align: center;
-   border-inline: 1px solid var(--border);
-   min-height: 100svh;
-   display: flex;
-   flex-direction: column;
-   box-sizing: border-box;
- }
-
- body {
-   margin: 0;
-   overflow-x: hidden;
-   overflow-y: scroll;
-
- }
-
- /* Setting fonts size for h1,p and etc. */
- h1,
- h2 {
-   font-family: var(--heading);
-   font-weight: 500;
-   color: var(--text-main);
-   font-size: 3.2rem;
-   font-weight: 800;
-   margin-bottom: 1rem;
- }
-
- h1 {
-   font-size: 56px;
-   line-height: 1.1;
-   letter-spacing: -1px;
-   margin: 32px 0;
-
-   @media (max-width: 1024px) {
-     font-size: 36px;
-     margin: 20px 0;
-   }
- }
-
- h2 {
-   font-size: 24px;
-   line-height: 118%;
-   letter-spacing: -0.24px;
-   margin: 0 0 8px;
-
-   @media (max-width: 1024px) {
-     font-size: 20px;
-   }
- }
-
- p {
-   margin: 0;
-   font-size: 1.1rem;
-   color: var(--text-subtle);
-   line-height: 1.5;
- }
-
- button {
-   font-size: 0.9rem;
- }
-
- a {
-   text-decoration: none;
- }
-
- code,
- .counter {
-   font-family: var(--mono);
-   display: inline-flex;
-   border-radius: 4px;
-   color: var(--text-h);
- }
-
- code {
-   font-size: 15px;
-   line-height: 135%;
-   padding: 4px 8px;
-   background: var(--code-bg);
- }
-
- a.Multi-color-text,
- div.Multi-color-text,
- h1.Multi-color-text,
- h2.Multi-color-text,
- h3.Multi-color-text,
- p.Multi-color-text,
- span.Multi-color-text {
-   color: transparent;
-   -webkit-text-fill-color: transparent;
-   background: linear-gradient(to right, var(--primary) 50%, var(--primary-quaternary));
-   background-clip: text;
-   -webkit-background-clip: text;
- }
-
- /* Custom scrollbar styling */
- ::-webkit-scrollbar {
-   width: 8px;
-   height: 8px;
- }
-
- ::-webkit-scrollbar-track {
-   background: #181825;
- }
-
- ::-webkit-scrollbar-thumb {
-   background: #45475a;
-   border-radius: 4px;
- }
-
- ::-webkit-scrollbar-thumb:hover {
-   background: #585b70;
- }
-
- .parallax-text {
-   will-change: transform;
-   transition: transform 0s !important;
- }
-
- /*=======================================- ANIMATIONS -==================================*/
- @keyframes slideUp {
-   0% {
-     opacity: 0;
-     transform: translateY(20px);
-   }
-
-   100% {
-     opacity: 1;
-     transform: translateY(0);
-   }
- }
-
- @keyframes float {
-
-   0%,
-   100% {
-     transform: translateY(0);
-   }
-
-   50% {
-     transform: translateY(-10px);
-   }
- }
-
- @keyframes pulseGlow {
-
-   0%,
-   100% {
-     box-shadow: 0 0 15px var(--primary-glow);
-   }
-
-   50% {
-     box-shadow: 0 0 30px var(--primary-glow-hover);
-   }
- }
-
- @keyframes flipX {
-   from {
-     transform: rotateY(0deg);
-   }
-
-   to {
-     transform: rotateY(360deg);
-   }
- }
-
- @keyframes visible-for-a-while {
-   1% {
-     opacity: 1;
-   }
-
-   60% {
-     opacity: 1;
-   }
-
-   70% {
-     opacity: 1;
-   }
-
-   100% {
-     opacity: 0;
-   }
- }
-
- /* --- Glitch Animations --- */
- @keyframes cardSliceGlitch {
-   0% {
-     clip-path: inset(0 0 0 0);
-   }
-
-   15% {
-     clip-path: inset(0 0 0 0);
-   }
-
-   17% {
-     clip-path: inset(0 0 0 0);
-   }
-
-   98% {
-     clip-path: inset(0 0 0 0);
-   }
-
-   99% {
-     clip-path: inset(10% 0 50% 0);
-   }
-
-   100% {
-     clip-path: inset(0 0 0 0);
-   }
- }
-
- @keyframes glitchSplitTop {
-   0% {
-     transform: translate(0);
-     clip-path: inset(0 0 0 0);
-     opacity: 0;
-   }
-
-   20% {
-     transform: translate(0);
-     clip-path: inset(0 0 0 0);
-     opacity: 0;
-   }
-
-   98% {
-     transform: translate(3px, 1px);
-     clip-path: inset(30% 0 20% 0);
-     opacity: 0;
-   }
-
-   99% {
-     transform: translate(-2% 50%);
-     clip-path: inset(10% 0 70% 0);
-     opacity: 1;
-   }
-
-   100% {
-     transform: translate(5% -20%);
-     clip-path: inset(5% 0 60% 0);
-     opacity: 1;
-   }
- }
-
- @keyframes glitchSplitBottom {
-   0% {
-     transform: translate(0);
-     clip-path: inset(60% 0 0 0);
-     opacity: 0;
-   }
-
-   20% {
-     transform: translate(3px, 2px);
-     clip-path: inset(50% 0 10% 0);
-     opacity: 0;
-   }
-
-   98% {
-     transform: translate(-3px, -1px);
-     clip-path: inset(20% 0 30% 0);
-     opacity: 0;
-   }
-
-   99% {
-     transform: translate(-2% 50%);
-     clip-path: inset(10% 0 7% 0);
-     opacity: 1;
-   }
-
-   100% {
-     transform: translate(5% -20%);
-     clip-path: inset(5% 0 6% 0);
-     opacity: 1;
-   }
- }
-
- @keyframes idleGlitch {
-
-   0%,
-   15%,
-   100% {
-     clip-path: inset(0 0 0 0);
-     box-shadow: 0 0 0 3px var(--primary);
-     opacity: 0.2;
-   }
-
-   3% {
-     clip-path: inset(25% 0 45% 0);
-     box-shadow: -4px 0 #ff0055, 4px 0 #00ffe1;
-     opacity: 0.85;
-   }
-
-   6% {
-     clip-path: inset(60% 0 10% 0);
-     box-shadow: 4px 0 #ff0055, -4px 0 #00ffe1;
-     opacity: 0.95;
-   }
-
-   9% {
-     clip-path: inset(10% 0 70% 0);
-     box-shadow: -2px 0 #00ffe1, 2px 0 #ff0055;
-     opacity: 0.7;
-   }
-
-   12% {
-     clip-path: inset(0 0 0 0);
-     box-shadow: 0 0 0 3px var(--primary);
-     opacity: 0.2;
-   }
- }
-
- /* Plays only once when .glitch-active is attached by JS */
- .bg-card.glitch-active {
-   animation: singleGlitchBurst 0.5s ease-in-out;
- }
-
- /* File: index.css */
-
- @keyframes fullCardRGBGlitch {
-
-   /* Rest for 99.6% of the timeline (e.g. ~29.8s out of 30s) */
-   0%,
-   99.3%,
-   100% {
-     clip-path: inset(0 0 0 0);
-     filter: none;
-     opacity: 0.2;
-   }
-
-   /* Rapid 0.12s burst in the final 0.4% */
-   99.6% {
-     clip-path: inset(18% -15px 52% -15px);
-     filter: drop-shadow(-8px 9px #00ffe1) drop-shadow(8px 2px #ff0055);
-     opacity: 1;
-   }
-
-   99.85% {
-     clip-path: inset(62% -15px 8% -15px);
-     filter: drop-shadow(-8px 15px red) drop-shadow(8px -2px #00ffe1);
-     opacity: 1;
-   }
- }
-
- @keyframes fullCardRGBGlitchHover {
-
-   /* Resting state for 97% of the loop */
-   0%,
-   96%,
-   100% {
-     clip-path: inset(0 0 0 0);
-     filter: drop-shadow(0 0 0 transparent);
-     opacity: 0.2;
-   }
-
-   /* Glitch triggers briefly in the last 3% */
-   97% {
-     /* clip-path: inset(18% -15px 52% -15px); */
-     filter: drop-shadow(-8px 0 2px #00ffe1) drop-shadow(8px 0 2px #ff0055);
-     opacity: 1;
-   }
-
-   98% {
-     /* clip-path: inset(62% -15px 8% -15px); */
-     filter: drop-shadow(8px 0 10px #00ffe1) drop-shadow(-8px -9px #ff0055);
-     opacity: 1;
-   }
-
-   99% {
-     /* clip-path: inset(5% -15px 2% -15px); */
-     filter: drop-shadow(-8px 0 2px #00ffe1) drop-shadow(8px 0 2px #ff0055);
-     opacity: 1;
-   }
- }
+/*Project: Social Discovery */
+/*File: src/index.css  */
+
+/* This file is just for settings, variables and animations*/
+
+/*========================================- SETTINGS & VARIABLES -===================================*/
+:root {
+  /* Harmonized Color Palette */
+  --primary: #00e5e1;
+  --primary-secondary: #00b3b0;
+  --primary-tertiary: #151c2c;
+  --primary-quaternary: #0095ff;
+  --primary-quinary: #03498b;
+  --primary-glow: rgba(0, 229, 225, 0.3);
+  --primary-glow-hover: rgba(0, 229, 225, 0.6);
+
+  /* Light-Backgrounds */
+  --bg-light: #dbdbdb;
+  --bg-card: #334155;
+  --border-color: #1E293B;
+  /* Typography */
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-dim: #cbd5e1;
+  --text-subtle: #64748b;
+  --text-main-oposite: #0b0f19;
+
+
+  /* Dark-Backgrounds */
+  --bg-dark: #0b0f19;
+  --bg-card: #151c2c;
+  --border-color: #1e293b;
+  /* Typography */
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-dim: #cbd5e1;
+  --text-subtle: #64748b;
+  --text-main-oposite: #0b0f19;
+
+  /* Transitions */
+  --transition-fast: all 0.15s ease;
+  --transition-base: all 0.2s ease;
+  --transition-slow: all 0.3s ease;
+  --transition-very-slow: all 1s ease;
+  --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+  /* Fonts */
+  --sans: system-ui, 'Inter', Roboto, sans-serif;
+  --heading: system-ui, 'Inter', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+  --Comfortaa: 'Comfortaa', Roboto, sans-serif;
+  --Montserrat: 'Montserrat', Roboto, sans-serif;
+  --Press-Start-2P: 'Press Start 2P', Roboto, sans-serif;
+  --Doto: 'doto', Roboto, sans-serif;
+  --tech: 'orbitron', inter, sans-serif;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color: var(--text-muted);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border-color);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  background-color: var(--bg-dark);
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 56px;
+  line-height: 1.1;
+  letter-spacing: -1px;
+  margin: 32px 0;
+
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+
+p {
+  margin: 0;
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+button {
+  font-size: 0.9rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--bg-card);
+  color: var(--primary);
+}
+
+a.Multi-color-text,
+div.Multi-color-text,
+h1.Multi-color-text,
+h2.Multi-color-text,
+h3.Multi-color-text,
+p.Multi-color-text,
+span.Multi-color-text {
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  background: linear-gradient(to right, var(--primary) 50%, var(--primary-quaternary));
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-secondary);
+}
+
+/* Animations */
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulseGlow {
+
+  0%,
+  100% {
+    box-shadow: 0 0 15px var(--primary-glow);
+  }
+
+  50% {
+    box-shadow: 0 0 30px var(--primary-glow-hover);
+  }
+}
+
+@keyframes fullCardRGBGlitchHover {
+
+  0%,
+  96%,
+  100% {
+    filter: drop-shadow(0 0 0 transparent);
+    opacity: 0.2;
+  }
+
+  97% {
+    filter: drop-shadow(-8px 0 2px var(--primary)) drop-shadow(8px 0 2px #ff0055);
+    opacity: 1;
+  }
+
+  100% {
+    filter: drop-shadow(0 0 0 transparent);
+    opacity: 0.2;
+  }
+}
