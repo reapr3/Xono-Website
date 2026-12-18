@@ -3,8 +3,12 @@
 //import "../Style/DashboardStyle.scss";
   export default function landingPage() {
       return (
+        
           <div>
-          {/* Your landing page content here */}
+          {
+            
+          /* Your landing page content here */
+          }
           </div>
       );
 }
