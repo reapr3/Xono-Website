@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | XONO</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+            <h1 class="logo">XONO</h1>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="project.html">Projects</a>
+                <a href="contact.html" aria-current="page">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-layout">
+            <div class="contact-copy">
+                <span class="eyebrow">Get in touch</span>
+                <h1>Let's create something extraordinary.</h1>
+                <p>Have an idea, a question, or a project in mind? Send us a message and let's start a conversation.</p>
+                <div class="contact-details">
+                    <div>
+                        <span>Email</span>
+                        <a href="mailto:berxwork@gmail.com">berxwork@gmail.com</a>
+                    </div>
+                    <div>
+                        <span>Response time</span>
+                        <p>Usually within 1-2 business days</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+                <div class="form-row">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" placeholder="Your name" required>
+                </div>
+                <div class="form-row">
+                    <label for="subject">Subject</label>
+                    <input id="subject" name="subject" type="text" placeholder="Subject" required>
+                </div>
+                <div class="form-row">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Tell us about your idea..." required></textarea>
+                </div>
+                <button type="submit">Send message</button>
+                <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 XONO. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="project.html">Projects</a>
+        </div>
+    </footer>
+    <script>
+        const contactForm = document.getElementById("contact-form");
+        const formStatus = document.getElementById("form-status");
+
+        contactForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const subject = document.getElementById("subject").value.trim();
+            const message = document.getElementById("message").value.trim();
+            const emailBody =
+                "Hi, my name is " + name + ".\n\n" +
+                "Message:\n" + message;
+
+            window.location.href =
+                "mailto:berxwork@gmail.com" +
+                "?subject=" + encodeURIComponent(subject) +
+                "&body=" + encodeURIComponent(emailBody);
+            formStatus.textContent = "Your default email app should open with your message ready to send.";
+        });
+    </script>
+</body>
+</html>
