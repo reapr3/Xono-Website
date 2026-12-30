@@ -1,0 +1,81 @@
+commit 9bc0f9e1d68f09e32540db7c6004ff0f93e986f2
+Merge: 3c0faac 6d8c533
+Author: ayeshariaz2447-source <ayeshariaz2447@example.com>
+Date:   Fri Dec 18 02:00:12 2026 +0500
+
+    Merge branch 'main' of https://github.com/reapr3/Xono-Website
+
+commit 3c0faacb666c30557fdd745f654d3f6a93088fef
+Author: ayeshariaz2447-source <ayeshariaz2447@example.com>
+Date:   Fri Dec 18 01:42:24 2026 +0500
+
+    Initial commit
+
+ index.html                                   |    6 +-
+ public/city.hdr                              |  Bin 1540678 -> 0 bytes
+ public/earth.glb                             |  Bin 20361636 -> 0 bytes
+ public/earth_landmask.png                    |  Bin 40556 -> 0 bytes
+ public/favicon.svg                           |    1 -
+ public/icons.svg                             |   24 -
+ src/.index.css.kate-swp                      |  Bin 0 -> 262 bytes
+ src/App.tsx                                  |   15 +-
+ src/Style/DashboardStyle.scss                |  309 --
+ src/Style/FooterStyle.scss                   |  139 -
+ src/Style/LandingPageStyle.scss              |  629 ----
+ src/Style/LoginStyle.scss                    |  224 --
+ src/Style/QuickSignUpPreviewStyle.scss       |  418 ---
+ src/Style/SignUpStyle.scss                   |  207 --
+ src/Style/VerticalProgressStyle.scss         |   79 -
+ src/assets/hero.png                          |  Bin 44919 -> 0 bytes
+ src/assets/react.svg                         |    1 -
+ src/assets/vite.svg                          |    1 -
+ src/assets/xono-1.svg                        |  101 +
+ src/components/.nav-bar.tsx.kate-swp         |  Bin 0 -> 1097 bytes
+ src/components/Footer.tsx                    |   56 -
+ src/components/Hero3D/EarthModel.jsx         |  532 ---
+ src/components/Hero3D/Hero3D.tsx             |   45 -
+ src/components/Icons/ArrowDown.tsx           |   10 -
+ src/components/Icons/Bell.tsx                |    8 -
+ src/components/Navbar.tsx                    |   31 -
+ src/components/QuickSignUpPreview.tsx        |   43 -
+ src/components/VerticalProgress.tsx          |   72 -
+ src/components/WhiteDots.jpg                 |  Bin 484580 -> 0 bytes
+ src/components/landingPageComp/spotLight.tsx |   47 -
+ src/components/nav-bar.tsx                   |    0
+ src/components/white-dots.svg                | 4785 --------------------------
+ src/index.css                                |  676 ++--
+ src/pages/Dashboard.tsx                      |  149 -
+ src/pages/LandingPage.tsx                    |  358 --
+ src/pages/Login.tsx                          |  100 -
+ src/pages/SignUp.tsx                         |  118 -
+ src/pages/landing-page.tsx                   |   10 +
+ 38 files changed, 358 insertions(+), 8836 deletions(-)
+
+commit 6d8c5335e9fc30958de7a02883f831c182fcc91e
+Author: reapr3 <reapr3r@gmail.com>
+Date:   Thu Dec 17 15:03:22 2026 +0000
+
+    Update website
+
+ Index.html | 15 +++++++++++++++
+ README.md  |  2 --
+ 2 files changed, 15 insertions(+), 2 deletions(-)
+
+commit 54e8993d40f64166dad941078ee046c828f0bc55
+Author: reapr3 <reapr3r@gmail.com>
+Date:   Wed Dec 16 12:40:42 2026 -0500
+
+    Initial commit
+
+ README.md | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit 76c70eb653117c529d11eb88b44d2a59574b8fe2
+Author: ayeshariaz2447-source <ayeshariaz2447@example.com>
+Date:   Sat Oct 10 13:54:23 2026 +0500
+
+    made a massage fro smaller screen
+
+ src/Style/LandingPageStyle.scss | 35 +++++++++++++++++++++++++++++++++++
+ src/pages/LandingPage.tsx       |  3 +++
+ 2 files changed, 38 insertions(+)

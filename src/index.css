@@ -1,238 +1,83 @@
-/*Project: Social Discovery */
-/*File: src/index.css  */
-
-/* This file is just for settings, variables and animations*/
-
-/*========================================- SETTINGS & VARIABLES -===================================*/
-:root {
-  /* Harmonized Color Palette */
-  --primary: #00e5e1;
-  --primary-secondary: #00b3b0;
-  --primary-tertiary: #151c2c;
-  --primary-quaternary: #0095ff;
-  --primary-quinary: #03498b;
-  --primary-glow: rgba(0, 229, 225, 0.3);
-  --primary-glow-hover: rgba(0, 229, 225, 0.6);
-
-  /* Light-Backgrounds */
-  --bg-light: #dbdbdb;
-  --bg-card: #334155;
-  --border-color: #1E293B;
-  /* Typography */
-  --text-main: #f8fafc;
-  --text-muted: #94a3b8;
-  --text-dim: #cbd5e1;
-  --text-subtle: #64748b;
-  --text-main-oposite: #0b0f19;
-
-
-  /* Dark-Backgrounds */
-  --bg-dark: #0b0f19;
-  --bg-card: #151c2c;
-  --border-color: #1e293b;
-  /* Typography */
-  --text-main: #f8fafc;
-  --text-muted: #94a3b8;
-  --text-dim: #cbd5e1;
-  --text-subtle: #64748b;
-  --text-main-oposite: #0b0f19;
-
-  /* Transitions */
-  --transition-fast: all 0.15s ease;
-  --transition-base: all 0.2s ease;
-  --transition-slow: all 0.3s ease;
-  --transition-very-slow: all 1s ease;
-  --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-  --transition-bounce: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-
-  /* Fonts */
-  --sans: system-ui, 'Inter', Roboto, sans-serif;
-  --heading: system-ui, 'Inter', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
-  --Comfortaa: 'Comfortaa', Roboto, sans-serif;
-  --Montserrat: 'Montserrat', Roboto, sans-serif;
-  --Press-Start-2P: 'Press Start 2P', Roboto, sans-serif;
-  --Doto: 'doto', Roboto, sans-serif;
-  --tech: 'orbitron', inter, sans-serif;
-
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color: var(--text-muted);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-
-  @media (max-width: 1024px) {
-    font-size: 16px;
-  }
-}
-
-#root {
-  width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border-color);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  overflow-x: hidden;
-  overflow-y: scroll;
-  background-color: var(--bg-dark);
-}
-
-h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 800;
-  color: var(--text-main);
-  margin-bottom: 1rem;
+title {
+	text-align: center;
 }
 
 h1 {
-  font-size: 56px;
-  line-height: 1.1;
-  letter-spacing: -1px;
-  margin: 32px 0;
-
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
-  }
+	color: #101522;
+/* 	font-size: 48px; */ /*it was overwriting so i removed it*/
+	text-align: center;
 }
 
-h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
+body {
+	background-color: #EEEDF2;
+	font-family: Arial, sans-serif;
+	min-height: 100vh;
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+}
 
-  @media (max-width: 1024px) {
-    font-size: 20px;
-  }
+body > main {
+	flex: 1;
+}
+
+main {
+	text-align: center;
 }
 
 p {
-  margin: 0;
-  font-size: 1.1rem;
-  color: var(--text-muted);
-  line-height: 1.5;
+	color: #424B57;
+}
+span{
+	color:#63E7FF;
+}
+span.multi-color{
+	background: linear-gradient(90deg, #63E7FF, #004cff);
+
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
 }
 
 button {
-  font-size: 0.9rem;
+	background-color: #63E7FF;
+	color: #101522;
+	padding: 15px 25px;
+	border: none;
+	border-radius: 8px;
+	cursor: pointer;
+
+	&:hover {
+		background-color: #4FC3F7;
+	}
 }
 
-a {
-  text-decoration: none;
+.eyebrow {
+	color: #101522;
+	font-size: 13px;
+	font-weight: 800;
+	letter-spacing: 2px;
+	text-transform: uppercase;
 }
 
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: 4px;
+main > * {
+	animation: page-enter 500ms ease-out both;
 }
 
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--bg-card);
-  color: var(--primary);
+@keyframes page-enter {
+	from {
+		opacity: 0;
+		transform: translateY(12px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
 }
 
-a.Multi-color-text,
-div.Multi-color-text,
-h1.Multi-color-text,
-h2.Multi-color-text,
-h3.Multi-color-text,
-p.Multi-color-text,
-span.Multi-color-text {
-  color: transparent;
-  -webkit-text-fill-color: transparent;
-  background: linear-gradient(to right, var(--primary) 50%, var(--primary-quaternary));
-  background-clip: text;
-  -webkit-background-clip: text;
-}
-
-/* Custom scrollbar styling */
-::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--bg-dark);
-}
-
-::-webkit-scrollbar-thumb {
-  background: #1e293b;
-  border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: var(--primary-secondary);
-}
-
-/* Animations */
-@keyframes slideUp {
-  0% {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes float {
-
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(-10px);
-  }
-}
-
-@keyframes pulseGlow {
-
-  0%,
-  100% {
-    box-shadow: 0 0 15px var(--primary-glow);
-  }
-
-  50% {
-    box-shadow: 0 0 30px var(--primary-glow-hover);
-  }
-}
-
-@keyframes fullCardRGBGlitchHover {
-
-  0%,
-  96%,
-  100% {
-    filter: drop-shadow(0 0 0 transparent);
-    opacity: 0.2;
-  }
-
-  97% {
-    filter: drop-shadow(-8px 0 2px var(--primary)) drop-shadow(8px 0 2px #ff0055);
-    opacity: 1;
-  }
-
-  100% {
-    filter: drop-shadow(0 0 0 transparent);
-    opacity: 0.2;
-  }
+@media (prefers-reduced-motion: reduce) {
+	main > * {
+		animation: none;
+		transition: none;
+	}
 }

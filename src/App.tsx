@@ -1,16 +1,16 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-//
-// import Dashboard from "./pages/Dashboard";
- import LandingPage from "./pages/landing-page";
-// import SignUp from "./pages/SignUp";
-// import Login from "./pages/Login";
+import LandingPage from "./pages/landing-page.tsx";
+import ContactPage from "./pages/Contact-page.tsx";
+import ProjectsPage from "./pages/Projects-page";
 
 export default function App() {
   return (
     <BrowserRouter>
-      <Routes>
-        <Route path="landing-page" element={<LandingPage />} />
-      </Routes>
+    <Routes>
+    <Route path="/" element={<LandingPage />} />
+    <Route path="/projects" element={<ProjectsPage />} />
+    <Route path="/contact" element={<ContactPage />} />
+    </Routes>
     </BrowserRouter>
   );
 }
