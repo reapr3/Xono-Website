@@ -90,7 +90,7 @@ export default function LandingPage() {
     <div className="staff-avatar" aria-hidden="true">I</div>
     <div className="staff-info">
       <span className="staff-role">Developer</span>
-      <h3>iris_out1234</h3>
+      <h3>Sleepy_head</h3>
       <p>Frontend ● Designer ● WebGL</p>
     </div>
     <div className="staff-socials">
@@ -98,7 +98,7 @@ export default function LandingPage() {
         href="https://github.com"
         target="_blank"
         rel="noreferrer"
-        aria-label="iris_out1234 GitHub"
+        aria-label="Sleepy_head GitHub"
       >
         <GitHubIcon />
       </a>
@@ -106,7 +106,7 @@ export default function LandingPage() {
         href="https://discord.com"
         target="_blank"
         rel="noreferrer"
-        aria-label="iris_out1234 Discord"
+        aria-label="Sleepy_head Discord"
       >
         <DiscordIcon />
       </a>
