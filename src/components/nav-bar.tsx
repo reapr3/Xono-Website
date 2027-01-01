@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { NavLink } from "react-router-dom";
+import { NavLink, Link } from "react-router-dom";
 import "../styles/HeaderStyle.scss";
 export default function Navbar() {
 
@@ -18,7 +18,10 @@ export default function Navbar() {
             <NavLink to="/contact">Contact</NavLink>
           </div>
 
-          <a className="start-btn" >Get Started</a>
+
+          <Link to="/contact" className="start-btn">
+          Get Started
+          </Link>
 
           <div className={`manu-icon ${isOpen ? "open" : ""}`} onClick={ToggleOpen}>
             <div className="line line1"></div>

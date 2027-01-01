@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { GitHubIcon, DiscordIcon } from "../components/SocialIcons.tsx";
 import ArrowRightIcon from "../components/arrow_right.tsx";
 import Navbar from "../components/nav-bar.tsx";
@@ -18,12 +19,14 @@ export default function LandingPage() {
 
 
         <div className="buttons-container">
-
-          <button className="btn-1">
-                Let's Collaborate <ArrowRightIcon className="arrow" />
-          </button>
-          <button className="btn-2">Explore Our Work</button>
+        <Link to="/contact" className="btn-1">
+        Let's Collaborate <ArrowRightIcon className="arrow" />
+        </Link>
+        <Link to="/projects" className="btn-2">
+        Explore Our Work
+        </Link>
         </div>
+
 
         <section className="cards" aria-label="What we do">
           <article className="card">
@@ -68,7 +71,7 @@ export default function LandingPage() {
     </div>
     <div className="staff-socials">
       <a
-        href="https://github.com"
+        href="https://github.com/reapr3"
         target="_blank"
         rel="noreferrer"
         aria-label="reapr3 GitHub"
@@ -76,7 +79,7 @@ export default function LandingPage() {
         <GitHubIcon />
       </a>
       <a
-        href="https://discord.com"
+        href="https://discord.gg/St2hHkKqGh"
         target="_blank"
         rel="noreferrer"
         aria-label="reapr3 Discord"
@@ -95,7 +98,7 @@ export default function LandingPage() {
     </div>
     <div className="staff-socials">
       <a
-        href="https://github.com"
+        href="https://github.com/IrisAloneBuilder"
         target="_blank"
         rel="noreferrer"
         aria-label="Sleepy_head GitHub"
@@ -103,7 +106,7 @@ export default function LandingPage() {
         <GitHubIcon />
       </a>
       <a
-        href="https://discord.com"
+        href="https://discord.gg/St2hHkKqGh"
         target="_blank"
         rel="noreferrer"
         aria-label="Sleepy_head Discord"

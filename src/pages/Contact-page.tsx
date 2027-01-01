@@ -63,6 +63,7 @@ export default function ContactPage() {
                 required
               />
             </div>
+
             <div className="form-row">
               <label htmlFor="subject">Subject</label>
               <input
@@ -75,6 +76,7 @@ export default function ContactPage() {
                 required
               />
             </div>
+
             <div className="form-row">
               <label htmlFor="message">Message</label>
               <textarea
@@ -85,9 +87,11 @@ export default function ContactPage() {
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 required
-              ></textarea>
+              />
             </div>
+
             <button type="submit">Send message</button>
+
             <p className="form-status" role="status" aria-live="polite">
               {status}
             </p>

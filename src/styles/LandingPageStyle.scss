@@ -41,9 +41,12 @@ div.main-div{
 	margin:0;
 	.btn-1,
 	.btn-2{
+		text-decoration:none;
+
 		position:relative;
 		border-radius:5rem;
 		height:2.5rem;
+		padding:0 1rem;
 		display:inline-flex;
 		justify-content:center;
 		align-items:center;
@@ -70,6 +73,8 @@ div.main-div{
 		&:hover{
 			background-color:#101522;
 			color:white;
+
+			text-decoration:none;
 	}
 	}
 	.btn-1:hover{
